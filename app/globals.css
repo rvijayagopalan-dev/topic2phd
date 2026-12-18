@@ -1,0 +1,41 @@
+:root {
+  color-scheme: dark;
+  font-family: Arial, sans-serif;
+  background: #07111f;
+  color: #fff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid #38bdf8;
+  outline-offset: 2px;
+}
+
+.stat-card {
+  background: #11213b;
+  padding: 16px;
+  border-radius: 12px;
+}
+
+.stat-card-title {
+  font-size: 13px;
+  opacity: 0.7;
+}
+
+.stat-card-value {
+  font-size: 30px;
+  font-weight: 700;
+}
